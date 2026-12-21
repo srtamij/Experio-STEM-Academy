@@ -156,3 +156,5 @@ The website stores the catalogue and meshes as gzip+base64 JSON, generated from 
 Run `npm test` at repository root (no dependencies to install). Checks cover catalogue/mesh completeness; project download presence; separate teacher/student permissions; assignment creation; class join/leave; saved progress; CORS; session logout. This GitHub edition was also tested in Chromium at a nested static URL and against the local standalone backend. See VALIDATION.md. The final site still needs verification on the actual GitHub Pages domain and backend after you deploy.
 
 Blockly and Skulpt retain their upstream license notices in `docs/vendor/`. Choose an appropriate license for your own repository and project content before public redistribution. No user accounts or live student data from Hatchable are exported.
+#   n e x e l - S T E M - A c a d e m y  
+ 
