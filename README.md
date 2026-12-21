@@ -1,37 +1,102 @@
-# Experio STEM Academy — GitHub edition (v1.1)
+# Experoi STEM Academy
 
-Original, self-contained school STEM website, adapted from the deployed SparkForge Hatchable app for GitHub repository hosting. No Hatchable credentials, hosted APIs or external CDN are needed to run the static learning tools.
+**An interactive STEM learning platform for Nursery to Grade 12.**
 
-## Included
+[![Open website](https://img.shields.io/badge/Website-Experoi_STEM_Academy-166c54?style=flat-square)](https://srtamij.github.io/experoi-STEM-Academy/)
+![Curriculum](https://img.shields.io/badge/Curriculum-Nursery_to_Grade_12-3776ab?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-70-ef9b34?style=flat-square)
+![CAD](https://img.shields.io/badge/CAD-STEP%20%7C%20STL%20%7C%20OBJ-596d9b?style=flat-square)
 
-- Nursery, LKG, UKG and Grades 1–12 (15 levels, 45 interactive lessons).
-- 70 searchable projects, individual CAD-derived images, materials, setup guides, source examples and interactive orbit/zoom/explode/OBJ viewers.
-- Each project has its own downloadable ZIP containing original STEP assembly, individual STL component files, reference image, CAD manifest, README and applicable Python/MicroPython files. 70 archives in total; 476 STL components; 45 projects with code (including one optional plotter).
-- Blockly 11.2.2 and Skulpt 1.2.0 vendored locally along with their licenses and media.
-- Student dashboard, formative quizzes, notes, learning records, browser-local demo classroom and saved coding workspace.
-- Optional standalone Node.js + SQLite backend: username/password accounts, scoped teacher/student roles, join codes, classroom assignments and private per-account progress. No external database service or npm runtime dependencies required.
-- Actual engineering generators, CSV index and illustrated curriculum document in `engineering/`.
+[**Open the learning platform**](https://srtamij.github.io/experoi-STEM-Academy/) · [Repository](https://github.com/srtamij/experoi-STEM-Academy) · [Project engineering index](engineering/Project_Index.csv)
+
+---
+
+## Project overview
+
+Experoi combines school-level science, technology, engineering and mathematics with hands-on electronics, robotics, programming and 3D design. The original, independently developed curriculum and project assets are organized into grade-wise lessons, quizzes and a searchable engineering catalogue.
+
+### Learning resources
+
+| Grade levels | Interactive lessons | STEM projects | 3D assemblies | STL parts |
+| :---: | :---: | :---: | :---: | :---: |
+| 15 | 45 | 70 | 70 | 476 |
+
+## Platform features
+
+| Learning module | Description |
+| --- | --- |
+| **Curriculum** | Nursery, LKG, UKG and Grades 1–12 learning pathways |
+| **Project catalogue** | 70 projects with CAD-derived visuals, materials and implementation guides |
+| **3D model viewer** | Rotate, zoom, explode and export OBJ viewing meshes |
+| **Engineering downloads** | 70 ZIP packages with STEP, STL, reference images and applicable code |
+| **Blockly studio** | Visual programming with Python code generation |
+| **Python workspace** | Browser-based code execution and downloadable programs |
+| **Assessment** | Formative quizzes, lesson completion and saved progress |
+| **Student dashboard** | Grade-specific learning paths and personal completion records |
+| **Teacher dashboard** | Demo classrooms locally; shared classrooms and assignments with optional backend |
+
+45 projects include source-code examples, including one optional desktop plotter. Remaining basic mechanical and hardwired experiments do not require firmware.
+
+## System architecture
+
+```mermaid
+flowchart TD
+    A["Students and Teachers"] --> B["GitHub Pages Frontend"]
+    B --> C["Curriculum and Quizzes"]
+    B --> D["Blockly and Python"]
+    B --> E["3D Viewer and Project Downloads"]
+    B --> F["Local Browser Progress"]
+    B -. Optional HTTPS API .-> G["Node.js Backend"]
+    G --> H[("SQLite Database")]
+    G --> I["Accounts, Classes and Assignments"]
+```
+
+## Technology stack
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | HTML5, CSS3, JavaScript |
+| Visual programming | Blockly 11.2.2 |
+| Browser Python | Skulpt 1.2.0 |
+| 3D | Custom CAD mesh viewer; STEP, STL and OBJ |
+| Embedded programming | ESP32, MicroPython and desktop Python examples |
+| Optional backend | Node.js and SQLite |
+| Static hosting | GitHub Pages |
+
+The frontend works without Hatchable credentials or an external CDN for the locally vendored coding tools. The internal configuration identifier `SPARKFORGE_CONFIG` remains unchanged for compatibility.
+
+## Quick start
+
+```bash
+git clone https://github.com/srtamij/experoi-STEM-Academy.git
+cd experoi-STEM-Academy
+python -m http.server 8000 --directory docs
+```
+
+Open [http://localhost:8000/](http://localhost:8000/). For shared accounts and cross-device records, configure the optional backend as described below.
+
+---
 
 ## A — Deploy a learning demo to GitHub Pages
 
 **GitHub Pages is static hosting.** The site works immediately in local/demo mode without a backend. Real shared accounts, cross-device progress and multi-student classrooms need Option B.
 
-1. Create an empty GitHub repository (for example `Experio-stem`). Extract the downloaded bundle so `README.md`, `docs/`, `backend/` and `.github/` are in the repository root. Do not upload the ZIP itself as the only file.
+1. Create an empty GitHub repository (for example `experoi-STEM-Academy`). Extract the downloaded bundle so `README.md`, `docs/`, `backend/` and `.github/` are in the repository root. Do not upload the ZIP itself as the only file.
 2. Open a terminal in the extracted directory. If the repo is empty:
 
    ```bash
    git init
    git add .
-   git commit -m "Launch Experio STEM Academy"
+   git commit -m "Launch Experoi STEM Academy"
    git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git remote add origin https://github.com/srtamij/experoi-STEM-Academy.git
    git push -u origin main
    ```
 
    If your existing repository contains files, clone it first, copy these folders into the clone, review changes, and commit; do not force-push. You can also use GitHub Desktop.
 
 3. On GitHub open the repository → **Settings → Pages**. Select **Deploy from a branch**, then branch **main** and folder **/docs**, and click **Save**. Wait for Pages deployment to finish.
-4. Open `https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/` (an account-root site uses the root URL). All asset URLs are relative, including Blockly, worker scripts, model data and project downloads. `docs/.nojekyll` is included.
+4. Open `https://srtamij.github.io/experoi-STEM-Academy/` (an account-root site uses the root URL). All asset URLs are relative, including Blockly, worker scripts, model data and project downloads. `docs/.nojekyll` is included.
 5. Keep `docs/config.js` set to `apiBase: ""` to use demo mode. No credentials or backend setup needed.
 
 Reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
@@ -81,21 +146,21 @@ Set these variables in the **backend host environment** (not in frontend Git fil
 | PORT | 8080, or host-assigned port |
 | NODE_ENV | production (enforces both registration keys) |
 | DB_PATH | /data/academy.sqlite on a persistent writable volume |
-| ALLOWED_ORIGINS | https://YOUR_USERNAME.github.io (origin only; no repository path or trailing slash; comma-separated if needed) |
+| ALLOWED_ORIGINS | https://srtamij.github.io (origin only; no repository path or trailing slash; comma-separated if needed) |
 | SCHOOL_SIGNUP_KEY | random private registration code; share only with authorized learners |
 | TEACHER_SIGNUP_KEY | different random code; share only with authorized teachers |
 
 If deploying locally with Docker, create private values in a local env file based on `.env.example`, then:
 ```bash
-docker build -t Experio-academy .
-docker run --rm -p 8080:8080 --env-file .env -v Experio-data:/data Experio-academy
+docker build -t sparkforge-academy .
+docker run --rm -p 8080:8080 --env-file .env -v sparkforge-data:/data sparkforge-academy
 ```
 
 For real hosting, use TLS / HTTPS and persistent volume, firewall the database, set exact allowed browser origins, configure reverse proxy protections and backups. Keep one backend instance for SQLite unless you replace it with a shared database. A proxy should enforce request limits and rate limiting; the sample includes process-local login/registration rate limits.
 
 Check `https://YOUR_BACKEND_HOST/api/health`. Then edit **docs/config.js** in GitHub:
 ```js
-window.Experio_CONFIG = { apiBase: "https://YOUR_BACKEND_HOST" };
+window.SPARKFORGE_CONFIG = { apiBase: "https://YOUR_BACKEND_HOST" };
 ```
 Commit and push. The browser now uses the backend for accounts and shared classroom progress. Registration keys are supplied in the sign-up form, never added to config.js. The backend stores passwords using salted scrypt and hashed random session tokens; tokens in sessionStorage expire in 12 hours. Students cannot create or assign teacher classrooms. Teachers can see only progress for students who join their own classrooms; leaving removes that classroom access. Data is stored separately from the public Pages site.
 
@@ -156,6 +221,3 @@ The website stores the catalogue and meshes as gzip+base64 JSON, generated from 
 Run `npm test` at repository root (no dependencies to install). Checks cover catalogue/mesh completeness; project download presence; separate teacher/student permissions; assignment creation; class join/leave; saved progress; CORS; session logout. This GitHub edition was also tested in Chromium at a nested static URL and against the local standalone backend. See VALIDATION.md. The final site still needs verification on the actual GitHub Pages domain and backend after you deploy.
 
 Blockly and Skulpt retain their upstream license notices in `docs/vendor/`. Choose an appropriate license for your own repository and project content before public redistribution. No user accounts or live student data from Hatchable are exported.
-#   n e x e l - S T E M - A c a d e m y 
- 
- 
