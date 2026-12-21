@@ -1,4 +1,4 @@
-# SparkForge STEM Academy — GitHub edition (v1.1)
+# Experio STEM Academy — GitHub edition (v1.1)
 
 Original, self-contained school STEM website, adapted from the deployed SparkForge Hatchable app for GitHub repository hosting. No Hatchable credentials, hosted APIs or external CDN are needed to run the static learning tools.
 
@@ -16,13 +16,13 @@ Original, self-contained school STEM website, adapted from the deployed SparkFor
 
 **GitHub Pages is static hosting.** The site works immediately in local/demo mode without a backend. Real shared accounts, cross-device progress and multi-student classrooms need Option B.
 
-1. Create an empty GitHub repository (for example `sparkforge-stem`). Extract the downloaded bundle so `README.md`, `docs/`, `backend/` and `.github/` are in the repository root. Do not upload the ZIP itself as the only file.
+1. Create an empty GitHub repository (for example `Experio-stem`). Extract the downloaded bundle so `README.md`, `docs/`, `backend/` and `.github/` are in the repository root. Do not upload the ZIP itself as the only file.
 2. Open a terminal in the extracted directory. If the repo is empty:
 
    ```bash
    git init
    git add .
-   git commit -m "Launch SparkForge STEM Academy"
+   git commit -m "Launch Experio STEM Academy"
    git branch -M main
    git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
    git push -u origin main
@@ -87,15 +87,15 @@ Set these variables in the **backend host environment** (not in frontend Git fil
 
 If deploying locally with Docker, create private values in a local env file based on `.env.example`, then:
 ```bash
-docker build -t sparkforge-academy .
-docker run --rm -p 8080:8080 --env-file .env -v sparkforge-data:/data sparkforge-academy
+docker build -t Experio-academy .
+docker run --rm -p 8080:8080 --env-file .env -v Experio-data:/data Experio-academy
 ```
 
 For real hosting, use TLS / HTTPS and persistent volume, firewall the database, set exact allowed browser origins, configure reverse proxy protections and backups. Keep one backend instance for SQLite unless you replace it with a shared database. A proxy should enforce request limits and rate limiting; the sample includes process-local login/registration rate limits.
 
 Check `https://YOUR_BACKEND_HOST/api/health`. Then edit **docs/config.js** in GitHub:
 ```js
-window.SPARKFORGE_CONFIG = { apiBase: "https://YOUR_BACKEND_HOST" };
+window.Experio_CONFIG = { apiBase: "https://YOUR_BACKEND_HOST" };
 ```
 Commit and push. The browser now uses the backend for accounts and shared classroom progress. Registration keys are supplied in the sign-up form, never added to config.js. The backend stores passwords using salted scrypt and hashed random session tokens; tokens in sessionStorage expire in 12 hours. Students cannot create or assign teacher classrooms. Teachers can see only progress for students who join their own classrooms; leaving removes that classroom access. Data is stored separately from the public Pages site.
 
@@ -156,5 +156,6 @@ The website stores the catalogue and meshes as gzip+base64 JSON, generated from 
 Run `npm test` at repository root (no dependencies to install). Checks cover catalogue/mesh completeness; project download presence; separate teacher/student permissions; assignment creation; class join/leave; saved progress; CORS; session logout. This GitHub edition was also tested in Chromium at a nested static URL and against the local standalone backend. See VALIDATION.md. The final site still needs verification on the actual GitHub Pages domain and backend after you deploy.
 
 Blockly and Skulpt retain their upstream license notices in `docs/vendor/`. Choose an appropriate license for your own repository and project content before public redistribution. No user accounts or live student data from Hatchable are exported.
-#   n e x e l - S T E M - A c a d e m y  
+#   n e x e l - S T E M - A c a d e m y 
+ 
  
