@@ -1,0 +1,8 @@
+Engineering starter archive validation
+70/70 project directories, STEP headers, PNG images and CAD manifests verified.
+476 individual binary STL files verified for declared triangle counts and finite vertex coordinates (224364 triangles total).
+All 142 Python files parsed successfully with Python AST.
+45 projects have code entries (44 programmable projects + optional seismograph plotter).
+Pure-Python checks passed: shortest path BFS including no-path case; prime classification for 1–18; SHT31 CRC test vector.
+Every referenced project file exists. CAD shapes were checked for validity during generation; exported STEP assemblies have not been mechanically interference-checked.
+No board flashing, real sensor/actuator tests, physical printing, certification or mechanical fit tests were performed. STL header/triangle checks do not establish printability or watertightness.

@@ -1,0 +1,37 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import net from 'node:net';
+import {setTimeout as delay} from 'node:timers/promises';
+const tempPort=()=>new Promise((resolve,reject)=>{const s=net.createServer();s.on('error',reject);s.listen(0,'127.0.0.1',()=>{const p=s.address().port;s.close(()=>resolve(p))})});
+test('account roles, private progress, assignments, class join and logout',async t=>{
+ const port=await tempPort(),base='http://127.0.0.1:'+port;
+ const proc=spawn(process.execPath,['backend/server.mjs'],{env:{...process.env,PORT:String(port),HOST:'127.0.0.1',DB_PATH:':memory:',NODE_ENV:'test',TEACHER_SIGNUP_KEY:'teacher-key-test',SCHOOL_SIGNUP_KEY:'school-key-test',ALLOWED_ORIGINS:'https://example.github.io'},stdio:['ignore','pipe','pipe']});let log='';proc.stderr.on('data',b=>log+=b);t.after(()=>proc.kill());
+ for(let i=0;i<60;i++){try{if((await fetch(base+'/api/health')).ok)break}catch{}if(i===59)throw Error(log||'Server not ready');await delay(50)}
+ const call=async(route,b,token,origin)=>{const r=await fetch(base+'/api/'+route,{method:b?'POST':'GET',headers:{...(b?{'Content-Type':'application/json'}:{}),...(token?{Authorization:'Bearer '+token}:{}),...(origin?{Origin:origin}:{})},...(b?{body:JSON.stringify(b)}:{})});return {status:r.status,data:await r.json(),headers:r.headers}};
+ const password='example-long-password', schoolKey='school-key-test', teacherKey='teacher-key-test';
+ assert.equal((await call('academy')).status,401);
+ assert.equal((await call('register',{username:'noauth',password,role:'teacher',schoolKey})).status,403);
+ const teach=await call('register',{username:'teach1',password,role:'teacher',schoolKey,teacherKey});
+ const stu=await call('register',{username:'learner1',password,role:'student',schoolKey});
+ const other=await call('register',{username:'teach2',password,role:'teacher',schoolKey,teacherKey});
+ assert.equal(teach.status,201);assert.equal(stu.status,201);assert.equal(other.status,201);
+ const T=teach.data.token,S=stu.data.token,O=other.data.token;
+ assert.equal((await call('academy',{action:'create',name:'Forbidden',grade:'6'},S)).status,403);
+ const c=(await call('academy',{action:'create',name:'Robotics',grade:'6'},T)).data;assert.ok(c.code);
+ assert.equal((await call('academy',{action:'assign',classId:c.id,kind:'project',target:'28',title:'Line follower'},O)).status,404);
+ assert.equal((await call('academy',{action:'assign',classId:c.id,kind:'project',target:'28',title:'Line follower'},T)).status,200);
+ assert.equal((await call('academy',{action:'join',code:c.code},S)).status,200);
+ const state={lessons:{'6-1':true},projects:{'28':true},scores:{'6':100},notes:{'6-1':'Test'},code:'print(5)'};
+ assert.equal((await call('academy',{action:'save',nickname:'Learner A',grade:'6',state},S)).status,200);
+ const student=(await call('academy',null,S)).data;assert.equal(student.profile.state.scores['6'],100);assert.equal(student.enrolled[0].assignments.length,1);assert.equal(student.owned.length,0);
+ const teacher=(await call('academy',null,T)).data;assert.equal(teacher.owned[0].students[0].nickname,'Learner A');assert.equal(teacher.owned[0].students[0].projects,1);assert.equal(teacher.owned[0].students[0].built['28'],true);assert.equal('notes' in teacher.owned[0].students[0],false);
+ assert.equal((await call('academy',null,O)).data.owned.length,0);
+ assert.equal((await call('academy',null,S,'https://evil.example')).status,403);
+ const cors=await call('academy',null,S,'https://example.github.io');assert.equal(cors.headers.get('access-control-allow-origin'),'https://example.github.io');
+ assert.equal((await call('academy',{action:'leave',classId:c.id},S)).status,200);
+ assert.equal((await call('academy',null,T)).data.owned[0].students.length,0);
+ assert.equal((await call('logout',{},S)).status,200);
+ assert.equal((await call('session',null,S)).status,401);
+ assert.equal((await call('login',{username:'learner1',password})).status,200);
+});

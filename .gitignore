@@ -1,0 +1,10 @@
+node_modules/
+backend/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.*
+!.env.example
+__pycache__/
+.DS_Store

@@ -1,0 +1,6 @@
+.git
+.env*
+backend/data
+node_modules
+engineering
+tests

@@ -1,0 +1,1011 @@
+[
+  {
+    "id": 1,
+    "name": "Balloon-powered car",
+    "dir": "01_balloon_powered_car",
+    "concept": "Air thrust; motion",
+    "parts": "Chassis, 4 wheels, axle guides, balloon/nozzle clamp; axles, balloon.",
+    "outcome": "No code. Compare travel distances.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: axle guides and 4 wheels; fit balloon and nozzle holder under supervision; compare distance.",
+    "stl_count": 6
+  },
+  {
+    "id": 2,
+    "name": "Magnetic car",
+    "dir": "02_magnetic_car",
+    "concept": "Attraction and repulsion",
+    "parts": "Chassis, wheel hubs, captive magnet holders; paired magnets, axles.",
+    "outcome": "No code. Compare magnet orientation.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: capture magnets in holders; orient attraction/repulsion; test model without loose magnets accessible to pupils.",
+    "stl_count": 7
+  },
+  {
+    "id": 3,
+    "name": "Pulley system",
+    "dir": "03_pulley_system",
+    "concept": "Simple machines",
+    "parts": "Base, tower, pulley wheels, hook, spool; cord and light weights.",
+    "outcome": "No code. Compare lift force.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: cord passes over wheel and secured hook; use light weights under supervision.",
+    "stl_count": 6
+  },
+  {
+    "id": 4,
+    "name": "Levitating pencil",
+    "dir": "04_levitating_pencil",
+    "concept": "Magnetic repulsion",
+    "parts": "Base, ring-magnet holders, pencil guide; ring magnets, pencil.",
+    "outcome": "No code. Find stable position.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: use secured ring magnets and guide, never loose magnets with young children.",
+    "stl_count": 4
+  },
+  {
+    "id": 5,
+    "name": "Floatline balance",
+    "dir": "05_floatline_balance",
+    "concept": "Equilibrium",
+    "parts": "Beam, fulcrum, weight trays, frame; thread, calibrated weights.",
+    "outcome": "No code. Balance different loads.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: mount beam on fulcrum; equal-length cords and trays; compare different masses.",
+    "stl_count": 5
+  },
+  {
+    "id": 6,
+    "name": "Tangram",
+    "dir": "06_tangram",
+    "concept": "Geometry",
+    "parts": "Seven puzzle shapes and frame; optional printed task cards.",
+    "outcome": "Shape-matching app optional.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: seven shapes and tray; use visual task cards and oversized pieces for younger pupils.",
+    "stl_count": 8
+  },
+  {
+    "id": 7,
+    "name": "Periscope",
+    "dir": "07_periscope",
+    "concept": "Reflection",
+    "parts": "Tubular housing, 45\u00b0 mirror seats, end caps; acrylic mirrors.",
+    "outcome": "No code. Observe beyond obstacle.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: fit two protected acrylic mirrors at 45 degrees to line of sight; verify image.",
+    "stl_count": 5
+  },
+  {
+    "id": 8,
+    "name": "Catapult challenge",
+    "dir": "08_catapult_challenge",
+    "concept": "Elastic energy",
+    "parts": "Base, pivoted lever, rubber-band anchor; soft foam target only.",
+    "outcome": "No code. Observe energy transfer with teacher.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical low-energy lever demonstration only; teacher supervises a soft foam ball. No high-force launching.",
+    "stl_count": 5
+  },
+  {
+    "id": 9,
+    "name": "Number domino",
+    "dir": "09_number_domino",
+    "concept": "Counting and patterns",
+    "parts": "Raised-number tiles, dots, storage tray.",
+    "outcome": "Optional counting app.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: numbered or dot tiles; match counts and sequences.",
+    "stl_count": 7
+  },
+  {
+    "id": 10,
+    "name": "Kangaroo walking slope",
+    "dir": "10_kangaroo_walking_slope",
+    "concept": "Gravity and friction",
+    "parts": "Walker body, pivoted legs, ramp, axle/pin.",
+    "outcome": "No code. Compare slope and gait.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: assemble pivoted walker and incline, check friction and motion.",
+    "stl_count": 5
+  },
+  {
+    "id": 11,
+    "name": "Balancing bird",
+    "dir": "11_balancing_bird",
+    "concept": "Centre of gravity",
+    "parts": "Bird shape, balancing stand, secured counterweight pockets.",
+    "outcome": "No code. Balance on support.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: secure weights in wing pockets, test balance over stand.",
+    "stl_count": 6
+  },
+  {
+    "id": 12,
+    "name": "Shape sorter",
+    "dir": "12_shape_sorter",
+    "concept": "Spatial reasoning",
+    "parts": "Box, lid, shape apertures, geometric blocks.",
+    "outcome": "Optional matching app.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: fit lid and shapes; supervise large pieces; verify insertion paths.",
+    "stl_count": 5
+  },
+  {
+    "id": 13,
+    "name": "Flight launcher",
+    "dir": "13_flight_launcher",
+    "concept": "Force and aerodynamics",
+    "parts": "Paper-plane guide, low-energy elastic holder, base; paper aircraft.",
+    "outcome": "No code. Supervised observation only.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: paper aircraft and low-energy supervised guide model; keep clear of faces.",
+    "stl_count": 5
+  },
+  {
+    "id": 14,
+    "name": "Rubber band guitar",
+    "dir": "14_rubber_band_guitar",
+    "concept": "Sound and vibration",
+    "parts": "Soundbox, bridge, string anchors; rubber bands.",
+    "outcome": "Optional audio visualizer; compare pitch.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: tension rubber bands lightly; observe vibration/pitch, supervise bands.",
+    "stl_count": 3
+  },
+  {
+    "id": 15,
+    "name": "Power your lamp",
+    "dir": "15_power_your_lamp",
+    "concept": "Basic circuits",
+    "parts": "LED, resistor, switch, battery; base, lamp shade, enclosure.",
+    "outcome": "No MCU. Verify switch and LED.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Battery pack (low voltage) \u2192 switch \u2192 resistor \u2192 LED \u2192 return. Use resistor sized for supply and LED current.",
+    "stl_count": 4
+  },
+  {
+    "id": 16,
+    "name": "Doodle bot",
+    "dir": "16_doodle_bot",
+    "concept": "Motor vibration",
+    "parts": "DC motor, eccentric mass, battery; body, motor clamp, pen holders.",
+    "outcome": "No MCU. Observe drawn patterns.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Battery \u2192 switch \u2192 low-voltage DC motor \u2192 return; secure eccentric mass and guard moving motor.",
+    "stl_count": 5
+  },
+  {
+    "id": 17,
+    "name": "Morse code machine",
+    "dir": "17_morse_code_machine",
+    "concept": "Encoding",
+    "parts": "Button, LED, resistor, buzzer; key lever and enclosure.",
+    "outcome": "No MCU. Transmit simple words.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Battery \u2192 momentary key \u2192 active buzzer or LED+series resistor \u2192 return (match ratings).",
+    "stl_count": 4
+  },
+  {
+    "id": 18,
+    "name": "Seismograph",
+    "dir": "18_seismograph",
+    "concept": "Vibration",
+    "parts": "Pendulum, pen, paper; frame and supports; accelerometer optional.",
+    "outcome": "Graph manually or Python optional.",
+    "code_kind": "Optional Desktop Python",
+    "code_files": [
+      "code/demo.py",
+      "code/sample.csv"
+    ],
+    "dependencies": "Optional desktop Python + matplotlib.",
+    "wiring": "Mechanical pendulum and pen; no firmware. Optional CSV plotter for teacher-recorded measurements.",
+    "stl_count": 5
+  },
+  {
+    "id": 19,
+    "name": "Smart house",
+    "dir": "19_smart_house",
+    "concept": "Sensor automation",
+    "parts": "LDR, PIR, LEDs, transistor; building walls, roof, mounts.",
+    "outcome": "Hardwired logic; switch with light/motion.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Low-voltage light divider/PIR module \u2192 appropriately rated transistor or logic MOSFET driver \u2192 LED with resistor. Separate threshold calibration.",
+    "stl_count": 7
+  },
+  {
+    "id": 20,
+    "name": "Water dispenser",
+    "dir": "20_water_dispenser",
+    "concept": "Proximity switching",
+    "parts": "IR sensor, MOSFET, small pump, separate tank; nozzle and stand.",
+    "outcome": "No MCU required; hands-free dispense.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "IR sensor module \u2192 rated transistor/MOSFET driver with flyback protection \u2192 low-voltage pump. Use common reference, separate water/electronics.",
+    "stl_count": 5
+  },
+  {
+    "id": 21,
+    "name": "Smart streetlight",
+    "dir": "21_smart_streetlight",
+    "concept": "Light-dependent control",
+    "parts": "LDR, resistor, transistor, LED; street pole and road base.",
+    "outcome": "No MCU. Switch at dark threshold.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "LDR divider \u2192 comparator/module or transistor switching stage \u2192 LED/resistor. Determine polarity and threshold.",
+    "stl_count": 9
+  },
+  {
+    "id": 22,
+    "name": "Walking bot",
+    "dir": "22_walking_bot",
+    "concept": "Linkages",
+    "parts": "Geared motor, switch, battery; body, legs, crank and pins.",
+    "outcome": "No MCU. Observe motion and linkage.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Battery \u2192 switch \u2192 motor rated for supply \u2192 return; protect and guard moving mechanical linkage.",
+    "stl_count": 10
+  },
+  {
+    "id": 23,
+    "name": "Balloon-powered car",
+    "dir": "23_balloon_powered_car",
+    "concept": "Propulsion variation",
+    "parts": "Improved modular chassis, hubs, guides; balloon and axles.",
+    "outcome": "No MCU. Compare friction and mass.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: same balloon car principles, compare mass/friction; no code.",
+    "stl_count": 7
+  },
+  {
+    "id": 24,
+    "name": "Advanced magnetic car",
+    "dir": "24_advanced_magnetic_car",
+    "concept": "Magnetic force",
+    "parts": "Track, chassis, captive magnet mounts; magnets.",
+    "outcome": "No MCU. Experiment with spacing.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: secure magnets and compare spacing; guide model only.",
+    "stl_count": 8
+  },
+  {
+    "id": 25,
+    "name": "Air pressure",
+    "dir": "25_air_pressure",
+    "concept": "Pneumatics",
+    "parts": "Syringes without needles, tubing; piston mounts and linkage.",
+    "outcome": "No MCU. Demonstrate force transfer.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: needle-free syringes and tubing; demonstrate low-pressure displacement, never compressed gas.",
+    "stl_count": 4
+  },
+  {
+    "id": 26,
+    "name": "Flight launcher",
+    "dir": "26_flight_launcher",
+    "concept": "Motion and energy",
+    "parts": "Guide rail, base and release lever; paper aircraft.",
+    "outcome": "No MCU; supervised low-energy demo.",
+    "code_kind": "No code required",
+    "code_files": [],
+    "dependencies": "No required software; teacher-guided experiment.",
+    "wiring": "Mechanical: paper airplane guide and teacher-supervised release; no firmware.",
+    "stl_count": 5
+  },
+  {
+    "id": 27,
+    "name": "ESP32 motor control",
+    "dir": "27_esp32_motor_control",
+    "concept": "PWM and H-bridge",
+    "parts": "ESP32, driver, motor; motor bench and bracket.",
+    "outcome": "MicroPython PWM; vary speed and direction.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "TB6612 AIN1 GPIO4, AIN2 GPIO5, PWMA GPIO6; STBY asserted at 3.3 V. Motor supply separate; grounds common.",
+    "stl_count": 3
+  },
+  {
+    "id": 28,
+    "name": "Line-following robot",
+    "dir": "28_line_following_robot",
+    "concept": "Feedback and sensing",
+    "parts": "ESP32, IR array, dual motors; chassis, sensor bar, wheels.",
+    "outcome": "Read sensors; follow track; optional PID.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Motor L: 4,5,6; R: 7,8,9. Digital IR L/C/R GPIO10/11/12, active-low on line; adjust after calibration.",
+    "stl_count": 8
+  },
+  {
+    "id": 29,
+    "name": "Obstacle avoidance",
+    "dir": "29_obstacle_avoidance",
+    "concept": "Distance and decisions",
+    "parts": "ESP32, range sensor, motors; chassis and front bracket.",
+    "outcome": "Stop/turn at configurable distance.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Robot motor pins as kit.py; ultrasonic TRIG13, ECHO14 (3.3 V level-shifted).",
+    "stl_count": 6
+  },
+  {
+    "id": 30,
+    "name": "Sensor-driven automation",
+    "dir": "30_sensor_driven_automation",
+    "concept": "Conditional logic",
+    "parts": "ESP32, light/temp/motion sensors; modular sensor enclosure.",
+    "outcome": "Read inputs, set outputs by rules.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Analog LDR output GPIO1 (3.3 V maximum), PIR GPIO10, LED GPIO12, driver-controlled fan GPIO13.",
+    "stl_count": 3
+  },
+  {
+    "id": 31,
+    "name": "Multi-axis robot movement",
+    "dir": "31_multi_axis_robot_movement",
+    "concept": "Kinematics",
+    "parts": "ESP32, 4 motors, drivers; chassis, compatible wheels.",
+    "outcome": "Motion vector to wheel commands.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Four TB6612 channels FL 4/5/6, FR 7/8/9, RL 10/11/12, RR 13/14/15; actual mecanum wheel orientation must be checked.",
+    "stl_count": 9
+  },
+  {
+    "id": 32,
+    "name": "Remote robotic control",
+    "dir": "32_remote_robotic_control",
+    "concept": "Wireless commands",
+    "parts": "ESP32 BLE/Wi-Fi, motor driver; robot chassis.",
+    "outcome": "Control UI; timeout and stop command.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Robot motor pins as kit.py. Connect a BLE GATT client to STEM_Robot; write F/B/L/R/S to RX UUID 6E400002-B5A3-F393-E0A9-E50E24DCCA9E at least every 500 ms. Demo network, controlled area only.",
+    "stl_count": 7
+  },
+  {
+    "id": 33,
+    "name": "Path planning",
+    "dir": "33_path_planning",
+    "concept": "Navigation",
+    "parts": "Encoders, line/range sensor; maze robot chassis.",
+    "outcome": "Grid/path algorithms; log decisions.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py",
+      "code/planner.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "No hardware needed for planner.py. Optional robot motors as kit.py. Timed motion is a supervised demo, not localization; calibrate cell travel and turns, keep robot lifted initially.",
+    "stl_count": 7
+  },
+  {
+    "id": 34,
+    "name": "IoT-connected robot",
+    "dir": "34_iot_connected_robot",
+    "concept": "Networking",
+    "parts": "ESP32, sensors, driver; chassis and electronics cover.",
+    "outcome": "MQTT/HTTP; publish status.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython + umqtt.simple; local broker; kit.py and config.py included.",
+    "wiring": "ESP32 with I2C SHT31 GPIO1 SDA, GPIO2 SCL. Motor drive pins per kit.py; motor remains stopped by this telemetry example. Edit config.py and install umqtt.simple.",
+    "stl_count": 6
+  },
+  {
+    "id": 35,
+    "name": "Object detection with sensors",
+    "dir": "35_object_detection_with_sensors",
+    "concept": "Distance and proximity",
+    "parts": "ToF/ultrasonic, ESP32; adjustable mount and base.",
+    "outcome": "Range threshold; sensor readings.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Ultrasonic TRIG13, ECHO14 via level adapter. LED GPIO12. For ToF use matching driver instead.",
+    "stl_count": 6
+  },
+  {
+    "id": 36,
+    "name": "Speed and direction control",
+    "dir": "36_speed_and_direction_control",
+    "concept": "Closed loop",
+    "parts": "Encoders, driver, motor; wheel/motor stand.",
+    "outcome": "Measure RPM; tune feedback.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Motor A 4/5/6. Encoder pulse output GPIO10 (3.3 V logic). Set PPR to measured pulses per motor/output shaft revolution.",
+    "stl_count": 6
+  },
+  {
+    "id": 37,
+    "name": "Robot arm programming",
+    "dir": "37_robot_arm_programming",
+    "concept": "Servo control",
+    "parts": "Servos, controller, separate supply; base, links, wrist, gripper.",
+    "outcome": "Joint limits, repeatable pick/place.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Servo signals GPIO4,5,6,7; independent rated 5 V servo supply and common ground. Verify pulse range and each joint limit; start without loaded gripper.",
+    "stl_count": 11
+  },
+  {
+    "id": 38,
+    "name": "Real-time telemetry",
+    "dir": "38_real_time_telemetry",
+    "concept": "Data reporting",
+    "parts": "ESP32, sensor, OLED; monitor enclosure.",
+    "outcome": "JSON, MQTT, timestamps and plots.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython; umqtt.simple; optional ssd1306.py driver; local MQTT broker.",
+    "wiring": "SHT31 and optional SSD1306 use I2C SDA1/SCL2; local broker host in config.py.",
+    "stl_count": 3
+  },
+  {
+    "id": 39,
+    "name": "Advanced capstone",
+    "dir": "39_advanced_capstone",
+    "concept": "Systems integration",
+    "parts": "Controller, application sensors/actuators; custom assembly.",
+    "outcome": "Requirements, integrated code, test report.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Conveyor motor 4/5/6; active-low IR GPIO10; servo signals 11/12/13/14. Separate motor/servo power. Use lightweight samples; guard rollers.",
+    "stl_count": 18
+  },
+  {
+    "id": 40,
+    "name": "Traffic signal",
+    "dir": "40_traffic_signal",
+    "concept": "",
+    "parts": "LEDs, resistors, controller; signal posts, road base.",
+    "outcome": "Timed state machine; correct light sequence.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Two sets of LEDs (red/yellow/green) A GPIO4/5/6, B GPIO7/8/9 via resistors. Classroom model only.",
+    "stl_count": 10
+  },
+  {
+    "id": 41,
+    "name": "Electronic dice",
+    "dir": "41_electronic_dice",
+    "concept": "",
+    "parts": "Button, LEDs; dice enclosure.",
+    "outcome": "Random values 1\u20136; display result.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Seven pip LEDs GPIO4\u201310 with resistors; button GPIO11 to GND. Pips indexes 0 TL,1 TR,2 ML,3 MR,4 BL,5 BR,6 center.",
+    "stl_count": 1
+  },
+  {
+    "id": 42,
+    "name": "Even / odd / prime machine",
+    "dir": "42_even_odd_prime_machine",
+    "concept": "",
+    "parts": "18 buttons, 3 LEDs, diode matrix or MCU; numbered panel.",
+    "outcome": "Classify selected number; 2 is even and prime.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "3\u00d76 button matrix rows 4/5/6, columns 7\u201312 with pull-ups; one switch at a time. LEDs EVEN13, ODD14, PRIME15 via resistors.",
+    "stl_count": 1
+  },
+  {
+    "id": 43,
+    "name": "Digital thermometer",
+    "dir": "43_digital_thermometer",
+    "concept": "",
+    "parts": "DS18B20, display; probe holder, enclosure.",
+    "outcome": "Read temperature; compare with reference.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython with onewire and ds18x20; optional ssd1306.py.",
+    "wiring": "DS18B20 DQ GPIO4 with 4.7 k\u03a9 pull-up to 3.3 V; optional SSD1306 SDA1/SCL2.",
+    "stl_count": 3
+  },
+  {
+    "id": 44,
+    "name": "Hand sanitizer dispenser",
+    "dir": "44_hand_sanitizer_dispenser",
+    "concept": "",
+    "parts": "IR, pump, MOSFET; bottle holder, nozzle.",
+    "outcome": "Detect hand and time the dispense.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Active-low IR sensor GPIO10, logic-level MOSFET/pump driver GPIO12; rated flyback path; water demo only, separate supply.",
+    "stl_count": 5
+  },
+  {
+    "id": 45,
+    "name": "Smart dustbin",
+    "dir": "45_smart_dustbin",
+    "concept": "",
+    "parts": "Range sensor, servo; bin and hinged lid.",
+    "outcome": "Open/close with timeout; avoid pinch points.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Ultrasonic TRIG13/ECHO14 level-shifted; lid servo GPIO4, verify open/close geometry and guard pinch points.",
+    "stl_count": 3
+  },
+  {
+    "id": 46,
+    "name": "Railway crossing",
+    "dir": "46_railway_crossing",
+    "concept": "",
+    "parts": "IR sensors, servo, LEDs; track base and gate.",
+    "outcome": "Sequence warning, close, open.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Approach IR GPIO10, exit IR GPIO11 active-low; gate servo GPIO4, warning LED GPIO12. Tabletop toy only; not safety control.",
+    "stl_count": 19
+  },
+  {
+    "id": 47,
+    "name": "Smart parking",
+    "dir": "47_smart_parking",
+    "concept": "",
+    "parts": "IR sensors, servo, LCD; parking bays, barrier.",
+    "outcome": "Count occupied spaces and control gate.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Parking sensors GPIO10\u201313 active-low, entry GPIO14; barrier servo GPIO4; optional OLED I2C GPIO1/2.",
+    "stl_count": 13
+  },
+  {
+    "id": 48,
+    "name": "Digital scale",
+    "dir": "48_digital_scale",
+    "concept": "",
+    "parts": "Load cell, HX711, display; platform and supports.",
+    "outcome": "Tare and calibrate against known mass.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "HX711 DT GPIO4, SCK GPIO5; load cell to HX711 E+/E-/A+/A- by its datasheet. Optional OLED 1/2. Calibrate factor using known weight.",
+    "stl_count": 4
+  },
+  {
+    "id": 49,
+    "name": "Automatic irrigation",
+    "dir": "49_automatic_irrigation",
+    "concept": "",
+    "parts": "Capacitive moisture sensor, pump; planter, nozzle holder.",
+    "outcome": "Threshold and hysteresis; log moisture.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Capacitive soil sensor analog GPIO1, pump driver GPIO12. Calibrate dry/wet readings and check max ADC voltage.",
+    "stl_count": 7
+  },
+  {
+    "id": 50,
+    "name": "Solar tracker",
+    "dir": "50_solar_tracker",
+    "concept": "",
+    "parts": "LDR array, servos, low-voltage panel; tilt/pan mount.",
+    "outcome": "Compare light levels; point panel.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Four LDR divider outputs TL/TR/BL/BR GPIO1/2/3/4 (3.3 V max); pan/tilt servo signal GPIO10/11. Verify mechanical limits.",
+    "stl_count": 4
+  },
+  {
+    "id": 51,
+    "name": "Smart elevator",
+    "dir": "51_smart_elevator",
+    "concept": "",
+    "parts": "Motor, limit switches, buttons; shaft, car, guide, guards.",
+    "outcome": "Floor state machine with end stops.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Motor A GPIO4/5/6; bottom/top normally-closed limit circuits GPIO10/11; up/down buttons GPIO12/13 to GND. Confirm switch meaning; model lift only.",
+    "stl_count": 7
+  },
+  {
+    "id": 52,
+    "name": "Weather station",
+    "dir": "52_weather_station",
+    "concept": "",
+    "parts": "BME280 or SHT31, ESP32; ventilated enclosure.",
+    "outcome": "Log environmental data; graph trends.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "SHT31 SDA GPIO1, SCL GPIO2; optional OLED on same bus. BME280 alternative requires a matching driver.",
+    "stl_count": 3
+  },
+  {
+    "id": 53,
+    "name": "Smart greenhouse",
+    "dir": "53_smart_greenhouse",
+    "concept": "",
+    "parts": "Temp/humidity and soil sensors, fan; greenhouse shell.",
+    "outcome": "Monitor climate and automate fan/pump.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "SHT31 I2C GPIO1/2; soil sensor ADC GPIO3; fan driver GPIO12; pump driver GPIO13; low-voltage supplies.",
+    "stl_count": 10
+  },
+  {
+    "id": 54,
+    "name": "Water level monitoring",
+    "dir": "54_water_level_monitoring",
+    "concept": "",
+    "parts": "Level sensor, pump; transparent tank and holder.",
+    "outcome": "Detect high/low levels and switch pump.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Low level dry switch GPIO10, high level full switch GPIO11 (contact to ground on condition), pump driver GPIO12.",
+    "stl_count": 6
+  },
+  {
+    "id": 55,
+    "name": "RFID attendance",
+    "dir": "55_rfid_attendance",
+    "concept": "",
+    "parts": "RFID reader, tags, ESP32; reader desk case.",
+    "outcome": "Read demo IDs, log simulated attendance.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "UART RFID ASCII-output reader, 9600 baud TX from reader to ESP RX GPIO18, voltage matched; ESP TX17 optional; OLED SDA1/SCL2. Use sample IDs only.",
+    "stl_count": 3
+  },
+  {
+    "id": 56,
+    "name": "Smart door lock",
+    "dir": "56_smart_door_lock",
+    "concept": "",
+    "parts": "RFID/keypad, servo; miniature door and latch.",
+    "outcome": "Validate demo credentials; lock/unlock model.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "ASCII UART RFID reader RX18/TX17 at 9600, servo GPIO4 with separate supply. Set permitted demo card ID in code. Not a security lock.",
+    "stl_count": 7
+  },
+  {
+    "id": 57,
+    "name": "BLE-controlled car",
+    "dir": "57_ble_controlled_car",
+    "concept": "",
+    "parts": "ESP32, driver, two motors; chassis and wheels.",
+    "outcome": "Wireless commands; disconnect stop.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Two motors per kit.py. BLE client sends F/B/L/R/S to RX characteristic at 500 ms or faster; timeout stops.",
+    "stl_count": 7
+  },
+  {
+    "id": 58,
+    "name": "Gesture robot",
+    "dir": "58_gesture_robot",
+    "concept": "",
+    "parts": "IMU, two ESP32 nodes, motors; handheld case and chassis.",
+    "outcome": "Map tilt to speed/direction.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py",
+      "code/gesture_transmitter.py"
+    ],
+    "dependencies": "Two ESP32-S3 MicroPython boards; lab Wi-Fi; kit.py and config.py included.",
+    "wiring": "Two ESP32 nodes. Robot uses kit.py motor wiring; handheld ADXL345 SDA1/SCL2, set ROBOT_IP. Use isolated lab Wi-Fi; receiver stops on timeout.",
+    "stl_count": 8
+  },
+  {
+    "id": 59,
+    "name": "GPS vehicle tracker",
+    "dir": "59_gps_vehicle_tracker",
+    "concept": "",
+    "parts": "GNSS, ESP32; protected electronics enclosure.",
+    "outcome": "Parse coordinates; show demo route.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "GNSS UART output TX to RX GPIO18, MCU TX17 optional; baud 9600 or module setting. Use a stationary demonstration or consented sample.",
+    "stl_count": 6
+  },
+  {
+    "id": 60,
+    "name": "Indoor location tracker",
+    "dir": "60_indoor_location_tracker",
+    "concept": "",
+    "parts": "ESP32, BLE beacons; beacon mounts, zone board.",
+    "outcome": "RSSI filtering and approximate zone logic.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "ESP32 BLE observer; configure BEACONS with known classroom beacon MACs (colon-free uppercase hex). No scanning for personal tracking.",
+    "stl_count": 6
+  },
+  {
+    "id": 61,
+    "name": "Water-quality monitor",
+    "dir": "61_water_quality_monitor",
+    "concept": "",
+    "parts": "pH, EC, temp sensors; cup, probe holder, enclosure.",
+    "outcome": "Calibrate and log demonstration readings.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Analog pH and EC interface outputs to ADC GPIO1/2, verify signal conditioning and 3.3 V max; DS18B20 GPIO4 with pull-up. Calibrate with two known standards. School demo only, not potable-water certification.",
+    "stl_count": 4
+  },
+  {
+    "id": 62,
+    "name": "Energy monitor",
+    "dir": "62_energy_monitor",
+    "concept": "",
+    "parts": "Low-voltage isolated current/voltage measurement; case.",
+    "outcome": "Compute power/energy on safe demo load.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "ONLY isolated low-voltage bench demo. Voltage divider and low-voltage current sensor analog output to ADC GPIO1/2; verify calibrated 3.3 V ranges. No mains.",
+    "stl_count": 3
+  },
+  {
+    "id": 63,
+    "name": "Colour sorting",
+    "dir": "63_colour_sorting",
+    "concept": "",
+    "parts": "Colour sensor, servo; chute, hopper, sorting bins.",
+    "outcome": "Classify sample colours; actuate gate.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "TCS34725 I2C GPIO1/2; sorting gate servo GPIO4; active-low sample sensor GPIO10. Calibrate under controlled illumination.",
+    "stl_count": 13
+  },
+  {
+    "id": 64,
+    "name": "Conveyor automation",
+    "dir": "64_conveyor_automation",
+    "concept": "",
+    "parts": "Gear motor, IR sensors, belt; rollers, frame and guard.",
+    "outcome": "Count items; stop on blockage.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Conveyor motor 4/5/6, entrance IR GPIO10 and blockage IR GPIO11 (active low). Guard belt and rollers.",
+    "stl_count": 9
+  },
+  {
+    "id": 65,
+    "name": "Face detection",
+    "dir": "65_face_detection",
+    "concept": "",
+    "parts": "Camera, Raspberry Pi or laptop; mount.",
+    "outcome": "Locate face in consented/local video; no ID storage.",
+    "code_kind": "Desktop Python",
+    "code_files": [
+      "code/demo.py"
+    ],
+    "dependencies": "Desktop Python: pip install opencv-python. Camera available; no recording.",
+    "wiring": "Laptop or Raspberry Pi with camera. Keep images local, obtain participant permission. No hardware firmware required.",
+    "stl_count": 7
+  },
+  {
+    "id": 66,
+    "name": "Voice-controlled robot",
+    "dir": "66_voice_controlled_robot",
+    "concept": "",
+    "parts": "Microphone, ESP32/laptop, motor driver; chassis.",
+    "outcome": "Map approved voice commands to motion.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py",
+      "code/voice_sender.py"
+    ],
+    "dependencies": "MicroPython robot; desktop Python packages vosk, sounddevice and separately downloaded Vosk language model. Voice moves only briefly due to watchdog.",
+    "wiring": "ESP32 robot receiver uses motor kit pins and config.py. Desktop computer with microphone runs voice_sender.py; download authorized Vosk model separately; isolated lab Wi-Fi.",
+    "stl_count": 8
+  },
+  {
+    "id": 67,
+    "name": "AI waste classification",
+    "dir": "67_ai_waste_classification",
+    "concept": "",
+    "parts": "Camera, computer, servo; chute and sample bins.",
+    "outcome": "Train/evaluate classifier on clean samples.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py",
+      "code/train_classifier.py",
+      "code/camera_demo.py",
+      "code/sort_gate_console.py"
+    ],
+    "dependencies": "Desktop pip install opencv-python numpy scikit-learn joblib; optional pyserial for manually confirmed sort_gate_console.py. Collect own labeled data. Optional ESP32 gate firmware needs 3.3 V TTL USB-UART. Camera demo is classification only.",
+    "wiring": "Desktop camera, clean sample materials, labelled images in dataset/paper, dataset/plastic etc. Optional gate servo signal GPIO4; ESP32 receives single P/L/S serial bytes from trusted desktop. Start with classification only.",
+    "stl_count": 13
+  },
+  {
+    "id": 68,
+    "name": "Plant disease classification",
+    "dir": "68_plant_disease_classification",
+    "concept": "",
+    "parts": "Camera, computer; imaging stand and controlled lighting.",
+    "outcome": "Label images, split data, report accuracy/limits.",
+    "code_kind": "Desktop Python",
+    "code_files": [
+      "code/camera_demo.py",
+      "code/train_classifier.py"
+    ],
+    "dependencies": "Desktop pip install opencv-python numpy scikit-learn joblib; collect own labeled data and train classifier first.",
+    "wiring": "Desktop camera and leaf samples under consistent light. Dataset folders healthy/affected or other teacher-defined labels. No diagnostic claims; do not rely on model for crop treatment.",
+    "stl_count": 6
+  },
+  {
+    "id": 69,
+    "name": "Warehouse robot",
+    "dir": "69_warehouse_robot",
+    "concept": "",
+    "parts": "ToF, encoders, drivers; base, bins and mock aisles.",
+    "outcome": "Navigation and safe stop; task completion.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py"
+    ],
+    "dependencies": "MicroPython on ESP32-S3; kit.py included.",
+    "wiring": "Two drive channels per kit.py (concept assembly shows 4 wheels; pair motors by side only with appropriately rated drivers), ultrasonic TRIG13/ECHO14 level adapted. Lightweight model, short timed path.",
+    "stl_count": 12
+  },
+  {
+    "id": 70,
+    "name": "Smart city model",
+    "dir": "70_smart_city_model",
+    "concept": "",
+    "parts": "Multiple ESP32 nodes, sensors, LEDs; roads/buildings.",
+    "outcome": "MQTT topics, dashboards and integrated demo.",
+    "code_kind": "MicroPython",
+    "code_files": [
+      "code/main.py",
+      "code/dashboard_subscriber.py"
+    ],
+    "dependencies": "MicroPython + umqtt.simple; desktop paho-mqtt for dashboard subscriber; local broker.",
+    "wiring": "Multiple classroom ESP32 nodes. SHT31 SDA1/SCL2; active-low parking input GPIO10; optional traffic LEDs GPIO4/5/6; local lab MQTT broker.",
+    "stl_count": 25
+  }
+]

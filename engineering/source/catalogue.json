@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "name": "Balloon-powered car",
+    "dir": "01_balloon_powered_car",
+    "concept": "Air thrust; motion",
+    "parts": "Chassis, 4 wheels, axle guides, balloon/nozzle clamp; axles, balloon.",
+    "outcome": "No code. Compare travel distances."
+  },
+  {
+    "id": 2,
+    "name": "Magnetic car",
+    "dir": "02_magnetic_car",
+    "concept": "Attraction and repulsion",
+    "parts": "Chassis, wheel hubs, captive magnet holders; paired magnets, axles.",
+    "outcome": "No code. Compare magnet orientation."
+  },
+  {
+    "id": 3,
+    "name": "Pulley system",
+    "dir": "03_pulley_system",
+    "concept": "Simple machines",
+    "parts": "Base, tower, pulley wheels, hook, spool; cord and light weights.",
+    "outcome": "No code. Compare lift force."
+  },
+  {
+    "id": 4,
+    "name": "Levitating pencil",
+    "dir": "04_levitating_pencil",
+    "concept": "Magnetic repulsion",
+    "parts": "Base, ring-magnet holders, pencil guide; ring magnets, pencil.",
+    "outcome": "No code. Find stable position."
+  },
+  {
+    "id": 5,
+    "name": "Floatline balance",
+    "dir": "05_floatline_balance",
+    "concept": "Equilibrium",
+    "parts": "Beam, fulcrum, weight trays, frame; thread, calibrated weights.",
+    "outcome": "No code. Balance different loads."
+  },
+  {
+    "id": 6,
+    "name": "Tangram",
+    "dir": "06_tangram",
+    "concept": "Geometry",
+    "parts": "Seven puzzle shapes and frame; optional printed task cards.",
+    "outcome": "Shape-matching app optional."
+  },
+  {
+    "id": 7,
+    "name": "Periscope",
+    "dir": "07_periscope",
+    "concept": "Reflection",
+    "parts": "Tubular housing, 45\u00b0 mirror seats, end caps; acrylic mirrors.",
+    "outcome": "No code. Observe beyond obstacle."
+  },
+  {
+    "id": 8,
+    "name": "Catapult challenge",
+    "dir": "08_catapult_challenge",
+    "concept": "Elastic energy",
+    "parts": "Base, pivoted lever, rubber-band anchor; soft foam target only.",
+    "outcome": "No code. Observe energy transfer with teacher."
+  },
+  {
+    "id": 9,
+    "name": "Number domino",
+    "dir": "09_number_domino",
+    "concept": "Counting and patterns",
+    "parts": "Raised-number tiles, dots, storage tray.",
+    "outcome": "Optional counting app."
+  },
+  {
+    "id": 10,
+    "name": "Kangaroo walking slope",
+    "dir": "10_kangaroo_walking_slope",
+    "concept": "Gravity and friction",
+    "parts": "Walker body, pivoted legs, ramp, axle/pin.",
+    "outcome": "No code. Compare slope and gait."
+  },
+  {
+    "id": 11,
+    "name": "Balancing bird",
+    "dir": "11_balancing_bird",
+    "concept": "Centre of gravity",
+    "parts": "Bird shape, balancing stand, secured counterweight pockets.",
+    "outcome": "No code. Balance on support."
+  },
+  {
+    "id": 12,
+    "name": "Shape sorter",
+    "dir": "12_shape_sorter",
+    "concept": "Spatial reasoning",
+    "parts": "Box, lid, shape apertures, geometric blocks.",
+    "outcome": "Optional matching app."
+  },
+  {
+    "id": 13,
+    "name": "Flight launcher",
+    "dir": "13_flight_launcher",
+    "concept": "Force and aerodynamics",
+    "parts": "Paper-plane guide, low-energy elastic holder, base; paper aircraft.",
+    "outcome": "No code. Supervised observation only."
+  },
+  {
+    "id": 14,
+    "name": "Rubber band guitar",
+    "dir": "14_rubber_band_guitar",
+    "concept": "Sound and vibration",
+    "parts": "Soundbox, bridge, string anchors; rubber bands.",
+    "outcome": "Optional audio visualizer; compare pitch."
+  },
+  {
+    "id": 15,
+    "name": "Power your lamp",
+    "dir": "15_power_your_lamp",
+    "concept": "Basic circuits",
+    "parts": "LED, resistor, switch, battery; base, lamp shade, enclosure.",
+    "outcome": "No MCU. Verify switch and LED."
+  },
+  {
+    "id": 16,
+    "name": "Doodle bot",
+    "dir": "16_doodle_bot",
+    "concept": "Motor vibration",
+    "parts": "DC motor, eccentric mass, battery; body, motor clamp, pen holders.",
+    "outcome": "No MCU. Observe drawn patterns."
+  },
+  {
+    "id": 17,
+    "name": "Morse code machine",
+    "dir": "17_morse_code_machine",
+    "concept": "Encoding",
+    "parts": "Button, LED, resistor, buzzer; key lever and enclosure.",
+    "outcome": "No MCU. Transmit simple words."
+  },
+  {
+    "id": 18,
+    "name": "Seismograph",
+    "dir": "18_seismograph",
+    "concept": "Vibration",
+    "parts": "Pendulum, pen, paper; frame and supports; accelerometer optional.",
+    "outcome": "Graph manually or Python optional."
+  },
+  {
+    "id": 19,
+    "name": "Smart house",
+    "dir": "19_smart_house",
+    "concept": "Sensor automation",
+    "parts": "LDR, PIR, LEDs, transistor; building walls, roof, mounts.",
+    "outcome": "Hardwired logic; switch with light/motion."
+  },
+  {
+    "id": 20,
+    "name": "Water dispenser",
+    "dir": "20_water_dispenser",
+    "concept": "Proximity switching",
+    "parts": "IR sensor, MOSFET, small pump, separate tank; nozzle and stand.",
+    "outcome": "No MCU required; hands-free dispense."
+  },
+  {
+    "id": 21,
+    "name": "Smart streetlight",
+    "dir": "21_smart_streetlight",
+    "concept": "Light-dependent control",
+    "parts": "LDR, resistor, transistor, LED; street pole and road base.",
+    "outcome": "No MCU. Switch at dark threshold."
+  },
+  {
+    "id": 22,
+    "name": "Walking bot",
+    "dir": "22_walking_bot",
+    "concept": "Linkages",
+    "parts": "Geared motor, switch, battery; body, legs, crank and pins.",
+    "outcome": "No MCU. Observe motion and linkage."
+  },
+  {
+    "id": 23,
+    "name": "Balloon-powered car",
+    "dir": "23_balloon_powered_car",
+    "concept": "Propulsion variation",
+    "parts": "Improved modular chassis, hubs, guides; balloon and axles.",
+    "outcome": "No MCU. Compare friction and mass."
+  },
+  {
+    "id": 24,
+    "name": "Advanced magnetic car",
+    "dir": "24_advanced_magnetic_car",
+    "concept": "Magnetic force",
+    "parts": "Track, chassis, captive magnet mounts; magnets.",
+    "outcome": "No MCU. Experiment with spacing."
+  },
+  {
+    "id": 25,
+    "name": "Air pressure",
+    "dir": "25_air_pressure",
+    "concept": "Pneumatics",
+    "parts": "Syringes without needles, tubing; piston mounts and linkage.",
+    "outcome": "No MCU. Demonstrate force transfer."
+  },
+  {
+    "id": 26,
+    "name": "Flight launcher",
+    "dir": "26_flight_launcher",
+    "concept": "Motion and energy",
+    "parts": "Guide rail, base and release lever; paper aircraft.",
+    "outcome": "No MCU; supervised low-energy demo."
+  },
+  {
+    "id": 27,
+    "name": "ESP32 motor control",
+    "dir": "27_esp32_motor_control",
+    "concept": "PWM and H-bridge",
+    "parts": "ESP32, driver, motor; motor bench and bracket.",
+    "outcome": "MicroPython PWM; vary speed and direction."
+  },
+  {
+    "id": 28,
+    "name": "Line-following robot",
+    "dir": "28_line_following_robot",
+    "concept": "Feedback and sensing",
+    "parts": "ESP32, IR array, dual motors; chassis, sensor bar, wheels.",
+    "outcome": "Read sensors; follow track; optional PID."
+  },
+  {
+    "id": 29,
+    "name": "Obstacle avoidance",
+    "dir": "29_obstacle_avoidance",
+    "concept": "Distance and decisions",
+    "parts": "ESP32, range sensor, motors; chassis and front bracket.",
+    "outcome": "Stop/turn at configurable distance."
+  },
+  {
+    "id": 30,
+    "name": "Sensor-driven automation",
+    "dir": "30_sensor_driven_automation",
+    "concept": "Conditional logic",
+    "parts": "ESP32, light/temp/motion sensors; modular sensor enclosure.",
+    "outcome": "Read inputs, set outputs by rules."
+  },
+  {
+    "id": 31,
+    "name": "Multi-axis robot movement",
+    "dir": "31_multi_axis_robot_movement",
+    "concept": "Kinematics",
+    "parts": "ESP32, 4 motors, drivers; chassis, compatible wheels.",
+    "outcome": "Motion vector to wheel commands."
+  },
+  {
+    "id": 32,
+    "name": "Remote robotic control",
+    "dir": "32_remote_robotic_control",
+    "concept": "Wireless commands",
+    "parts": "ESP32 BLE/Wi-Fi, motor driver; robot chassis.",
+    "outcome": "Control UI; timeout and stop command."
+  },
+  {
+    "id": 33,
+    "name": "Path planning",
+    "dir": "33_path_planning",
+    "concept": "Navigation",
+    "parts": "Encoders, line/range sensor; maze robot chassis.",
+    "outcome": "Grid/path algorithms; log decisions."
+  },
+  {
+    "id": 34,
+    "name": "IoT-connected robot",
+    "dir": "34_iot_connected_robot",
+    "concept": "Networking",
+    "parts": "ESP32, sensors, driver; chassis and electronics cover.",
+    "outcome": "MQTT/HTTP; publish status."
+  },
+  {
+    "id": 35,
+    "name": "Object detection with sensors",
+    "dir": "35_object_detection_with_sensors",
+    "concept": "Distance and proximity",
+    "parts": "ToF/ultrasonic, ESP32; adjustable mount and base.",
+    "outcome": "Range threshold; sensor readings."
+  },
+  {
+    "id": 36,
+    "name": "Speed and direction control",
+    "dir": "36_speed_and_direction_control",
+    "concept": "Closed loop",
+    "parts": "Encoders, driver, motor; wheel/motor stand.",
+    "outcome": "Measure RPM; tune feedback."
+  },
+  {
+    "id": 37,
+    "name": "Robot arm programming",
+    "dir": "37_robot_arm_programming",
+    "concept": "Servo control",
+    "parts": "Servos, controller, separate supply; base, links, wrist, gripper.",
+    "outcome": "Joint limits, repeatable pick/place."
+  },
+  {
+    "id": 38,
+    "name": "Real-time telemetry",
+    "dir": "38_real_time_telemetry",
+    "concept": "Data reporting",
+    "parts": "ESP32, sensor, OLED; monitor enclosure.",
+    "outcome": "JSON, MQTT, timestamps and plots."
+  },
+  {
+    "id": 39,
+    "name": "Advanced capstone",
+    "dir": "39_advanced_capstone",
+    "concept": "Systems integration",
+    "parts": "Controller, application sensors/actuators; custom assembly.",
+    "outcome": "Requirements, integrated code, test report."
+  },
+  {
+    "id": 40,
+    "name": "Traffic signal",
+    "dir": "40_traffic_signal",
+    "concept": "",
+    "parts": "LEDs, resistors, controller; signal posts, road base.",
+    "outcome": "Timed state machine; correct light sequence."
+  },
+  {
+    "id": 41,
+    "name": "Electronic dice",
+    "dir": "41_electronic_dice",
+    "concept": "",
+    "parts": "Button, LEDs; dice enclosure.",
+    "outcome": "Random values 1\u20136; display result."
+  },
+  {
+    "id": 42,
+    "name": "Even / odd / prime machine",
+    "dir": "42_even_odd_prime_machine",
+    "concept": "",
+    "parts": "18 buttons, 3 LEDs, diode matrix or MCU; numbered panel.",
+    "outcome": "Classify selected number; 2 is even and prime."
+  },
+  {
+    "id": 43,
+    "name": "Digital thermometer",
+    "dir": "43_digital_thermometer",
+    "concept": "",
+    "parts": "DS18B20, display; probe holder, enclosure.",
+    "outcome": "Read temperature; compare with reference."
+  },
+  {
+    "id": 44,
+    "name": "Hand sanitizer dispenser",
+    "dir": "44_hand_sanitizer_dispenser",
+    "concept": "",
+    "parts": "IR, pump, MOSFET; bottle holder, nozzle.",
+    "outcome": "Detect hand and time the dispense."
+  },
+  {
+    "id": 45,
+    "name": "Smart dustbin",
+    "dir": "45_smart_dustbin",
+    "concept": "",
+    "parts": "Range sensor, servo; bin and hinged lid.",
+    "outcome": "Open/close with timeout; avoid pinch points."
+  },
+  {
+    "id": 46,
+    "name": "Railway crossing",
+    "dir": "46_railway_crossing",
+    "concept": "",
+    "parts": "IR sensors, servo, LEDs; track base and gate.",
+    "outcome": "Sequence warning, close, open."
+  },
+  {
+    "id": 47,
+    "name": "Smart parking",
+    "dir": "47_smart_parking",
+    "concept": "",
+    "parts": "IR sensors, servo, LCD; parking bays, barrier.",
+    "outcome": "Count occupied spaces and control gate."
+  },
+  {
+    "id": 48,
+    "name": "Digital scale",
+    "dir": "48_digital_scale",
+    "concept": "",
+    "parts": "Load cell, HX711, display; platform and supports.",
+    "outcome": "Tare and calibrate against known mass."
+  },
+  {
+    "id": 49,
+    "name": "Automatic irrigation",
+    "dir": "49_automatic_irrigation",
+    "concept": "",
+    "parts": "Capacitive moisture sensor, pump; planter, nozzle holder.",
+    "outcome": "Threshold and hysteresis; log moisture."
+  },
+  {
+    "id": 50,
+    "name": "Solar tracker",
+    "dir": "50_solar_tracker",
+    "concept": "",
+    "parts": "LDR array, servos, low-voltage panel; tilt/pan mount.",
+    "outcome": "Compare light levels; point panel."
+  },
+  {
+    "id": 51,
+    "name": "Smart elevator",
+    "dir": "51_smart_elevator",
+    "concept": "",
+    "parts": "Motor, limit switches, buttons; shaft, car, guide, guards.",
+    "outcome": "Floor state machine with end stops."
+  },
+  {
+    "id": 52,
+    "name": "Weather station",
+    "dir": "52_weather_station",
+    "concept": "",
+    "parts": "BME280 or SHT31, ESP32; ventilated enclosure.",
+    "outcome": "Log environmental data; graph trends."
+  },
+  {
+    "id": 53,
+    "name": "Smart greenhouse",
+    "dir": "53_smart_greenhouse",
+    "concept": "",
+    "parts": "Temp/humidity and soil sensors, fan; greenhouse shell.",
+    "outcome": "Monitor climate and automate fan/pump."
+  },
+  {
+    "id": 54,
+    "name": "Water level monitoring",
+    "dir": "54_water_level_monitoring",
+    "concept": "",
+    "parts": "Level sensor, pump; transparent tank and holder.",
+    "outcome": "Detect high/low levels and switch pump."
+  },
+  {
+    "id": 55,
+    "name": "RFID attendance",
+    "dir": "55_rfid_attendance",
+    "concept": "",
+    "parts": "RFID reader, tags, ESP32; reader desk case.",
+    "outcome": "Read demo IDs, log simulated attendance."
+  },
+  {
+    "id": 56,
+    "name": "Smart door lock",
+    "dir": "56_smart_door_lock",
+    "concept": "",
+    "parts": "RFID/keypad, servo; miniature door and latch.",
+    "outcome": "Validate demo credentials; lock/unlock model."
+  },
+  {
+    "id": 57,
+    "name": "BLE-controlled car",
+    "dir": "57_ble_controlled_car",
+    "concept": "",
+    "parts": "ESP32, driver, two motors; chassis and wheels.",
+    "outcome": "Wireless commands; disconnect stop."
+  },
+  {
+    "id": 58,
+    "name": "Gesture robot",
+    "dir": "58_gesture_robot",
+    "concept": "",
+    "parts": "IMU, two ESP32 nodes, motors; handheld case and chassis.",
+    "outcome": "Map tilt to speed/direction."
+  },
+  {
+    "id": 59,
+    "name": "GPS vehicle tracker",
+    "dir": "59_gps_vehicle_tracker",
+    "concept": "",
+    "parts": "GNSS, ESP32; protected electronics enclosure.",
+    "outcome": "Parse coordinates; show demo route."
+  },
+  {
+    "id": 60,
+    "name": "Indoor location tracker",
+    "dir": "60_indoor_location_tracker",
+    "concept": "",
+    "parts": "ESP32, BLE beacons; beacon mounts, zone board.",
+    "outcome": "RSSI filtering and approximate zone logic."
+  },
+  {
+    "id": 61,
+    "name": "Water-quality monitor",
+    "dir": "61_water_quality_monitor",
+    "concept": "",
+    "parts": "pH, EC, temp sensors; cup, probe holder, enclosure.",
+    "outcome": "Calibrate and log demonstration readings."
+  },
+  {
+    "id": 62,
+    "name": "Energy monitor",
+    "dir": "62_energy_monitor",
+    "concept": "",
+    "parts": "Low-voltage isolated current/voltage measurement; case.",
+    "outcome": "Compute power/energy on safe demo load."
+  },
+  {
+    "id": 63,
+    "name": "Colour sorting",
+    "dir": "63_colour_sorting",
+    "concept": "",
+    "parts": "Colour sensor, servo; chute, hopper, sorting bins.",
+    "outcome": "Classify sample colours; actuate gate."
+  },
+  {
+    "id": 64,
+    "name": "Conveyor automation",
+    "dir": "64_conveyor_automation",
+    "concept": "",
+    "parts": "Gear motor, IR sensors, belt; rollers, frame and guard.",
+    "outcome": "Count items; stop on blockage."
+  },
+  {
+    "id": 65,
+    "name": "Face detection",
+    "dir": "65_face_detection",
+    "concept": "",
+    "parts": "Camera, Raspberry Pi or laptop; mount.",
+    "outcome": "Locate face in consented/local video; no ID storage."
+  },
+  {
+    "id": 66,
+    "name": "Voice-controlled robot",
+    "dir": "66_voice_controlled_robot",
+    "concept": "",
+    "parts": "Microphone, ESP32/laptop, motor driver; chassis.",
+    "outcome": "Map approved voice commands to motion."
+  },
+  {
+    "id": 67,
+    "name": "AI waste classification",
+    "dir": "67_ai_waste_classification",
+    "concept": "",
+    "parts": "Camera, computer, servo; chute and sample bins.",
+    "outcome": "Train/evaluate classifier on clean samples."
+  },
+  {
+    "id": 68,
+    "name": "Plant disease classification",
+    "dir": "68_plant_disease_classification",
+    "concept": "",
+    "parts": "Camera, computer; imaging stand and controlled lighting.",
+    "outcome": "Label images, split data, report accuracy/limits."
+  },
+  {
+    "id": 69,
+    "name": "Warehouse robot",
+    "dir": "69_warehouse_robot",
+    "concept": "",
+    "parts": "ToF, encoders, drivers; base, bins and mock aisles.",
+    "outcome": "Navigation and safe stop; task completion."
+  },
+  {
+    "id": 70,
+    "name": "Smart city model",
+    "dir": "70_smart_city_model",
+    "concept": "",
+    "parts": "Multiple ESP32 nodes, sensors, LEDs; roads/buildings.",
+    "outcome": "MQTT topics, dashboards and integrated demo."
+  }
+]

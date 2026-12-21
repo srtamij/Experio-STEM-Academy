@@ -1,0 +1,6 @@
+Blockly 11.2.2: Copyright Google LLC and Blockly contributors. Apache-2.0.
+Source: https://github.com/google/blockly ; package: https://www.npmjs.com/package/blockly/v/11.2.2
+Includes compressed runtime, standard blocks, English messages, Python generator and media from the pinned npm package. See LICENSE-blockly.txt.
+Skulpt 1.2.0: Copyright Scott Graham and Skulpt contributors. MIT license.
+Source: https://github.com/skulpt/skulpt ; package: https://www.npmjs.com/package/skulpt/v/1.2.0
+Includes minified Python runtime and standard library from the pinned npm package. See LICENSE-skulpt.txt.

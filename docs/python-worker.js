@@ -1,0 +1,2 @@
+importScripts('./vendor/skulpt.js','./vendor/skulpt-stdlib.js');
+self.onmessage=async e=>{try{Sk.configure({output:s=>self.postMessage({type:'output',text:s}),read:p=>{if(!Sk.builtinFiles||!Sk.builtinFiles.files[p])throw Error('Module not available: '+p);return Sk.builtinFiles.files[p]},__future__:Sk.python3,execLimit:2500,yieldLimit:100});await Sk.misceval.asyncToPromise(()=>Sk.importMainWithBody('<student>',false,String(e.data),true));self.postMessage({type:'done'})}catch(err){self.postMessage({type:'error',text:String(err)})}}
